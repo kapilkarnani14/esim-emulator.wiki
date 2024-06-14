@@ -21,9 +21,10 @@ I have created a directory named externalLibs, and I am storing both .c and .h f
 
 To compile the IPAd.c which acts as a server file, please execute with build options including TLS
 * gcc -o IPAd IPAd.c ../../externalLibs/mongoose.c -DMG_TLS=MG_TLS_BUILTIN -lssl -lcrypto
+For more information please check build options from mongoose: [mongoose build options](https://mongoose.ws/documentation/#build-options)
 
-To compile please execute 
-* gcc -o https_client https_client.c -lcurl
+To compile eIM please execute 
+* gcc -o eIM eIM.c -lcurl
 
 
 
