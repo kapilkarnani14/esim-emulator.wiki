@@ -1,0 +1,13 @@
+Welcome to the esim-emulator wiki!
+
+# Links to standards and helpful documentations 
+
+### This project implemented based on eSIM IoT Technical Specification Version 1.0 26 May 2023 which can be found from [GSMA standard](https://www.gsma.com/solutions-and-impact/technologies/esim/wp-content/uploads/2023/05/SGP.31-v1.1.pdf)
+
+### Above document describes in great detail the architecture of such a device, procedures, functions and so on, but we still need profiles to test the working of our emulator. 
+
+Several options are available for this, one straightforward option might be to generate dummy testing profiles ourselves and test emulator on that one, if you are interested in that, please head to this: [COMPRION GmbH](https://www.comprion.com/), they provide software solutions for creating profiles from scratch, want some helpful video to do so, you might want to check this video: [How To Create an eSIM Profile From Scratch](https://www.youtube.com/watch?v=Xmedo2qL-Io&ab_channel=COMPRIONGmbH), Good Luck with that!
+
+But above option requires a ton of expertise and one must be exactly familiar with what one needs, so there is a lazy option as well. What's best than already created test profiles? It turns out, there are many test profiles, they can be found on this github repository: [Generic-eUICC-Test-Profile-for-Device-Testing-Public](https://github.com/GSMATerminals/Generic-eUICC-Test-Profile-for-Device-Testing-Public/tree/master) 
+
+There is also extensive docuemntation for each version of test profiles, for more information please head to the PDFs in above repository. 
