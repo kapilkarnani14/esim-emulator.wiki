@@ -2,7 +2,7 @@ Welcome to the esim-emulator wiki!
 
 # Links to standards and helpful documentations 
 
-This project's implementation is based on eSIM IoT Technical Specification Version 1.0 26 May 2023 which can be found from [GSMA standard](https://www.gsma.com/solutions-and-impact/technologies/esim/wp-content/uploads/2023/05/SGP.31-v1.1.pdf)
+This project's implementation is based on eSIM IoT Technical Specification Version 1.0 which can be found from [GSMA standard](https://www.gsma.com/solutions-and-impact/technologies/esim/wp-content/uploads/2023/05/SGP.31-v1.1.pdf)
 
 Above document describes in great detail the architecture of such a device, procedures, functions and so on, but we still need profiles to test the working of our emulator. 
 
