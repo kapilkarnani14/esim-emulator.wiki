@@ -5,13 +5,13 @@ To establish secure between IPAd with eIM as required in standard, we are going 
 OpenSSL
 crypto
 
-Please install Dependencies using 
+### Please install Dependencies using 
 * sudo apt install openssl libssl-dev
 
-To compile the IPAd.c which acts as a server file, please execute 
+### To compile the IPAd.c which acts as a server file, please execute 
 * gcc -o IPAd IPAd.c -lssl -lcrypto
 
-To compile eIM please execute 
+### To compile eIM please execute 
 * gcc -o eIM eIM.c -lssl -lcrypto
 
 
