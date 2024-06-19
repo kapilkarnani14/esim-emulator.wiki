@@ -6,7 +6,7 @@ OpenSSL
 crypto
 
 
-To compile the IPAd.c which acts as a server file, please execute with build options including TLS
+To compile the IPAd.c which acts as a server file, please execute 
 * gcc -o server IPAd.c -lssl -lcrypto
 
 To compile eIM please execute 
