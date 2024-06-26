@@ -26,7 +26,7 @@ crypto
 Please compile the emulator using 
 * make 
 * ./emulator
-choose Profile Download option (1) and wait for emulator to work
+* choose Profile Download option (1)
 
 Reference 
 Profile download procedure is described in detailed in Section 3.2: Profile Download and Installation, of eSIM IoT Technical Specification 
