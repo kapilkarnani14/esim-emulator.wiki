@@ -23,5 +23,5 @@ crypto
 3. IPA parses eIM package to retrieve AC (Activation Code)
  * Contains information about SM-DP+ address and other relevant information needed for profile downloading
 
-# Reference 
+Reference 
 Profile download procedure is described in detailed in Section 3.2: Profile Download and Installation, of eSIM IoT Technical Specification 
