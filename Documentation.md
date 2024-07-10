@@ -14,6 +14,7 @@ crypto
 
 ### Please install Dependencies using 
 * sudo apt install openssl libssl-dev
+* pip install asn1vnparser
 
 
 ## Profile Downloading 
